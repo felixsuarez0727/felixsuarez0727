@@ -10,7 +10,7 @@
 
 # Hi, I'm Félix 👋
 
-**Software Engineer & applied AI researcher** · Costa Rica
+**Software Engineer & applied AI researcher** · Costa Rica · Spain
 
 I build software systems **and** the machine-learning models that run inside them: from cloud backends and databases to neural networks small enough to classify radio signals in real time on an iPhone.
 
