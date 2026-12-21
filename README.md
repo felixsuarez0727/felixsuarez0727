@@ -1,4 +1,5 @@
-![Félix Suárez Bonilla — Software Engineer · Applied AI · Signal Processing · Systems](https://github.com/user-attachments/assets/2c86a2bb-50e2-49b4-854e-d06792b2fa8d)
+![Félix Suárez Bonilla — Software Engineer · Applied AI · Signal Processing · Systems](https://github.com/user-attachments/assets/fd61c125-a055-4b86-aabd-6f3d8eed438a)
+
 
 <p align="center">
   <a href="https://felixsuarez0727.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-Visit-E0662A?style=for-the-badge&labelColor=161616" alt="Portfolio" /></a>
